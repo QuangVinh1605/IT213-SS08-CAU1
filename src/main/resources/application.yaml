@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: ss08_btvn
+
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key:
+
+      chat:
+        model: anthropic/claude-3-haiku
+
+      embedding:
+        model: text-embedding-3-small
+
+    vectorstore:
+      pgvector:
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+        dimensions: 1536
+        initialize-schema: true
+
+  datasource:
+    url:
+    username: postgres.gxhklnmefbmaymjodara
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true
